@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS db_login_java;
+USE db_login_java;
+
+CREATE TABLE IF NOT EXISTS USUARIOS (
+    identificacion VARCHAR(10) NOT NULL PRIMARY KEY,
+    nombres VARCHAR(100) NOT NULL,
+    apellidos VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
